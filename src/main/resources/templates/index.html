@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html
+  lang="vi"
+  xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{layout :: layout(~{::content}, ${title})}"
+>
+  <head>
+    <title>Trang chủ - Customer Management System</title>
+  </head>
+  <body>
+    <div th:fragment="content">
+      <!-- Hero Section -->
+      <div
+        class="hero-section bg-gradient-primary text-white rounded-3 p-5 mb-5"
+      >
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <h1 class="display-4 fw-bold mb-3">
+              <i class="fas fa-users me-3"></i>Customer Management System
+            </h1>
+            <p class="lead mb-4">
+              Hệ thống quản lý khách hàng hiện đại với giao diện thân thiện và
+              bảo mật cao
+            </p>
+            <div class="d-flex gap-3">
+              <a href="/customer/all" class="btn btn-light btn-lg">
+                <i class="fas fa-list me-2"></i>Xem danh sách
+              </a>
+              <a href="/hello" class="btn btn-outline-light btn-lg">
+                <i class="fas fa-hand-wave me-2"></i>Chào mừng
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-4 text-center">
+            <i class="fas fa-chart-line display-1 opacity-75"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Features Section -->
+      <div class="row g-4 mb-5">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center p-4">
+              <div
+                class="bg-primary bg-gradient rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                style="width: 60px; height: 60px"
+              >
+                <i class="fas fa-shield-alt text-white fs-4"></i>
+              </div>
+              <h5 class="card-title">Bảo mật cao</h5>
+              <p class="card-text text-muted">
+                Hệ thống bảo mật đa cấp với phân quyền chi tiết cho từng loại
+                người dùng
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center p-4">
+              <div
+                class="bg-success bg-gradient rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                style="width: 60px; height: 60px"
+              >
+                <i class="fas fa-mobile-alt text-white fs-4"></i>
+              </div>
+              <h5 class="card-title">Responsive</h5>
+              <p class="card-text text-muted">
+                Giao diện thân thiện trên mọi thiết bị từ desktop đến mobile
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center p-4">
+              <div
+                class="bg-info bg-gradient rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                style="width: 60px; height: 60px"
+              >
+                <i class="fas fa-bolt text-white fs-4"></i>
+              </div>
+              <h5 class="card-title">Hiệu suất cao</h5>
+              <p class="card-text text-muted">
+                Được xây dựng trên Spring Boot với hiệu suất tối ưu
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Stats -->
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card border-0 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex align-items-center">
+                <div class="flex-shrink-0">
+                  <div
+                    class="bg-primary bg-gradient rounded-circle d-flex align-items-center justify-content-center"
+                    style="width: 50px; height: 50px"
+                  >
+                    <i class="fas fa-users text-white"></i>
+                  </div>
+                </div>
+                <div class="flex-grow-1 ms-3">
+                  <h6 class="mb-0">Tổng số khách hàng</h6>
+                  <span class="text-primary fw-bold fs-4">2</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card border-0 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex align-items-center">
+                <div class="flex-shrink-0">
+                  <div
+                    class="bg-success bg-gradient rounded-circle d-flex align-items-center justify-content-center"
+                    style="width: 50px; height: 50px"
+                  >
+                    <i class="fas fa-check-circle text-white"></i>
+                  </div>
+                </div>
+                <div class="flex-grow-1 ms-3">
+                  <h6 class="mb-0">Hệ thống hoạt động</h6>
+                  <span class="text-success fw-bold fs-4">100%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
